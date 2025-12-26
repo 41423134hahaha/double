@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/brython@3/brython_stdlib.js"></script>
+    <style>
+        body { text-align: center; font-family: Arial; background-color: #2c3e50; color: white; margin-top: 20px; }
+        canvas { border: 5px solid #ecf0f1; background-color: #87CEEB; touch-action: none; cursor: crosshair; }
+        .info { margin-bottom: 10px; font-size: 18px; color: #f1c40f; }
+    </style>
+</head>
+<body onload="brython()">
+    <h1>雙發射器：小豬大軍連擊版</h1>
+    <div class="info">使用滑鼠拖曳左側「上下兩個」紅色圓點發射！</div>
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+    <script type="python" src="game.py"></script>
+</body>
+</html>
